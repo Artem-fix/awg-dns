@@ -1,0 +1,18 @@
+# This is private data. Do not parse.
+UID=1000
+USER=adminartem
+ACTIVE=1
+IS_DISPLAY=0
+STATE=active
+REMOTE=0
+LEADER_FD_SAVED=1
+TYPE=unspecified
+ORIGINAL_TYPE=unspecified
+CLASS=manager
+FIFO=/run/systemd/sessions/1.ref
+SERVICE=systemd-user
+POSITION=0
+LEADER=812
+AUDIT=1
+REALTIME=1781613298814952
+MONOTONIC=7149019

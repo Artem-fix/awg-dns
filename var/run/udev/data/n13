@@ -1,0 +1,8 @@
+I:541155314014
+E:ID_NET_DRIVER=veth
+E:ID_NET_LINK_FILE=/usr/lib/systemd/network/99-default.link
+E:ID_NET_NAME=veth3175fc2
+E:SYSTEMD_ALIAS=/sys/subsystem/net/devices/veth3175fc2
+G:systemd
+Q:systemd
+V:1

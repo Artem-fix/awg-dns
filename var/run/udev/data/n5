@@ -1,0 +1,9 @@
+I:15939027
+E:ID_NET_DRIVER=bridge
+E:ID_NET_NAMING_SCHEME=v257
+E:ID_NET_LINK_FILE=/usr/lib/systemd/network/99-default.link
+E:ID_NET_NAME=amn0
+E:SYSTEMD_ALIAS=/sys/subsystem/net/devices/amn0
+G:systemd
+Q:systemd
+V:1

@@ -1,0 +1,1 @@
+{"binary_name":"runc","root":"/var/run/docker/runtime-runc","systemd_cgroup":true}

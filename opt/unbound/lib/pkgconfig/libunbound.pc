@@ -1,0 +1,13 @@
+prefix=/opt/unbound
+exec_prefix=/opt/unbound
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: unbound
+Description: Library with validating, recursive, and caching DNS resolver
+URL: http://www.unbound.net
+Version: 1.22.0
+Requires.private:    libevent
+Libs: -L${libdir} -lunbound
+Libs.private: -lssl -levent -lpthread  -lcrypto -lnghttp2 -lprotobuf-c 
+Cflags: -I${includedir}
